@@ -1,28 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" role="img" aria-label="Ayush Dubey, Backend and AI developer">
-  <style>
-    text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
-    .l { opacity: 0; animation: show 12s infinite; }
-    .l2 { animation-delay: 4s; } .l3 { animation-delay: 8s; }
-    .cur { animation: blink 1s steps(1) infinite; }
-    @keyframes show { 0% { opacity: 0 } 3%, 30% { opacity: 1 } 33%, 100% { opacity: 0 } }
-    @keyframes blink { 50% { opacity: 0 } }
-    @media (prefers-reduced-motion: reduce) { .l, .cur { animation: none } .l1 { opacity: 1 } }
-  </style>
-  <defs>
-    <linearGradient id="g" x1="0" x2="1"><stop stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
-    <pattern id="d" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#30363d"/></pattern>
-  </defs>
-  <rect width="1000" height="260" rx="14" fill="#0d1117"/>
-  <rect width="1000" height="260" rx="14" fill="url(#d)"/>
-  <rect x=".5" y=".5" width="999" height="259" rx="14" fill="none" stroke="#30363d"/>
-  <circle cx="30" cy="28" r="6" fill="#ff5f56"/><circle cx="50" cy="28" r="6" fill="#ffbd2e"/><circle cx="70" cy="28" r="6" fill="#27c93f"/>
-  <text x="60" y="122" font-size="54" font-weight="700" fill="url(#g)">Ayush Dubey</text>
-  <text x="60" y="160" font-size="22" fill="#c9d1d9">Backend + AI Developer</text>
-  <g font-size="18" fill="#8b949e">
-    <text x="60" y="208" fill="#22d3ee">$</text>
-    <text class="l l1" x="82" y="208">building APIs with FastAPI and PostgreSQL</text>
-    <text class="l l2" x="82" y="208">RAG that answers only from what you may read</text>
-    <text class="l l3" x="82" y="208">LLM tools that don't pay to re-read your code</text>
-  </g>
-  <rect class="cur" x="60" y="222" width="10" height="3" fill="#a78bfa"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" role="img" aria-label="Ayush Dubey, Backend + AI Developer">
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.f{fill:none;stroke-width:2.5;stroke-dasharray:7 7;animation:f 1s linear infinite}
+.p{animation:p 3s ease-in-out infinite}
+@keyframes f{to{stroke-dashoffset:-14}}@keyframes p{50%{opacity:.35}}.l{opacity:0;animation:s 12s infinite}.l2{animation-delay:4s}.l3{animation-delay:8s}@keyframes s{0%{opacity:0}3%,30%{opacity:1}33%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.l1{opacity:1!important}}</style>
+<defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+<pattern id="d" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#30363d"/></pattern></defs>
+<rect x="1" y="1" width="998" height="258" rx="14" fill="#0d1117"/>
+<rect x="1" y="1" width="998" height="258" rx="14" fill="url(#d)" stroke="#30363d"/>
+<circle cx="30" cy="28" r="6" fill="#ff5f56"/><circle cx="50" cy="28" r="6" fill="#ffbd2e"/><circle cx="70" cy="28" r="6" fill="#27c93f"/><text x="60" y="122" font-size="58" font-weight="700" fill="url(#g)">Ayush Dubey</text><text x="60" y="162" font-size="24" fill="#c9d1d9">Backend + AI Developer</text><text x="60" y="212" font-size="19" fill="#22d3ee">$</text><text class="l l1" x="84" y="212" font-size="19" fill="#9da7b3">building APIs with FastAPI + PostgreSQL</text><text class="l l2" x="84" y="212" font-size="19" fill="#9da7b3">RAG with permissions built into the query</text><text class="l l3" x="84" y="212" font-size="19" fill="#9da7b3">LLM tools that never re-read unchanged code</text><path class="f" d="M700 70L770 130" stroke="#3b4657"/><path class="f" d="M770 130L720 195" stroke="#3b4657"/><path class="f" d="M770 130L840 60" stroke="#3b4657"/><path class="f" d="M770 130L860 150" stroke="#3b4657"/><path class="f" d="M720 195L810 215" stroke="#3b4657"/><path class="f" d="M860 150L810 215" stroke="#3b4657"/><path class="f" d="M840 60L930 100" stroke="#3b4657"/><path class="f" d="M860 150L930 100" stroke="#3b4657"/><path class="f" d="M860 150L940 200" stroke="#3b4657"/><circle class="p" style="animation-delay:0.00s" cx="700" cy="70" r="7" fill="#22d3ee"/><circle class="p" style="animation-delay:0.35s" cx="770" cy="130" r="11" fill="#a78bfa"/><circle class="p" style="animation-delay:0.70s" cx="720" cy="195" r="7" fill="#22d3ee"/><circle class="p" style="animation-delay:1.05s" cx="840" cy="60" r="7" fill="#a78bfa"/><circle class="p" style="animation-delay:1.40s" cx="860" cy="150" r="11" fill="#22d3ee"/><circle class="p" style="animation-delay:1.75s" cx="810" cy="215" r="7" fill="#a78bfa"/><circle class="p" style="animation-delay:2.10s" cx="930" cy="100" r="7" fill="#22d3ee"/><circle class="p" style="animation-delay:2.45s" cx="940" cy="200" r="7" fill="#a78bfa"/></svg>

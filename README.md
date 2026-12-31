@@ -1,39 +1,32 @@
 <img src="./assets/banner.svg" alt="Ayush Dubey, Backend + AI Developer" width="100%" />
 
-I'm a Computer Science undergraduate who builds **Python backends and LLM-powered tools**: APIs, retrieval pipelines, and the tests and containers around them.
+I'm a Computer Science undergraduate who builds **Python backends and LLM-powered tools**. I care about the parts around the model: what it's allowed to read, what it costs to run, and whether the tests pass.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/ayush-dubey-430a19328/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:mrakdubey2004@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/ayush-dubey-430a19328/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mrakdubey2004@gmail.com)
+[![LeetCode solutions](https://img.shields.io/badge/LeetCode_solutions-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://github.com/AYUSHDUBEY24/problemsSolved)
 
 ## Featured work
 
-### [DocRunner](https://github.com/AYUSHDUBEY24/DOCRUNNER)
-A CLI that generates a project's README from its actual code. It caches a summary of each file, so only changed chunks go back to the LLM. Covered by 263 tests.<br>
-`Python` `LLM` `Groq` `CLI`
+<a href="https://github.com/AYUSHDUBEY24/DOCRUNNER"><img src="./assets/docrunner.svg" alt="DocRunner pipeline: unchanged code reuses cached summaries, changed code goes to the LLM, then the README is generated" width="100%" /></a>
 
-### [TATHYA](https://github.com/AYUSHDUBEY24/TATHYA--sih26-)
-A secure case and evidence management system, built with a team for Smart India Hackathon 2026. It has role-based access, SHA-256 integrity checks with blockchain anchoring, and an AI assistant that searches only the documents a user is allowed to see.<br>
-`FastAPI` `PostgreSQL + pgvector` `RAG` `Next.js` `Docker`
+**[DocRunner](https://github.com/AYUSHDUBEY24/DOCRUNNER)** is a CLI that writes a project's README from its source and keeps it up to date. Each chunk's summary is cached, so editing one file means re-summarizing only what changed in it. Covered by 263 tests.
 
-### [Gitscope](https://github.com/AYUSHDUBEY24/Gitscope)
-A GitHub analytics dashboard, built collaboratively, with Docker Compose and automated CI. [Live demo](https://gitscope-ebon.vercel.app)<br>
-`FastAPI` `Next.js` `MongoDB` `GitHub Actions`
+`Python` `CLI` `LLM` `Groq` `pytest`
 
-### [Container security hardening](https://github.com/AYUSHDUBEY24/ca2devops)
-Hardened a Flask image and cut reported Trivy findings from 13,357 to 270 and its size from 1.61 GB to 232 MB, then signed it with Cosign.<br>
-`Docker` `Trivy` `Cosign`
+<br>
+
+<a href="https://github.com/AYUSHDUBEY24/TATHYA--sih26-"><img src="./assets/tathya.svg" alt="TATHYA flow: uploads are hashed and anchored on a blockchain; questions are filtered by access rights before retrieval" width="100%" /></a>
+
+**[TATHYA](https://github.com/AYUSHDUBEY24/TATHYA--sih26-)** is a prototype for managing legal documents and evidence, built with a team for Smart India Hackathon 2026. Its AI assistant can only retrieve from cases the user has access to, and a changed file no longer matches its anchored hash.
+
+`FastAPI` `PostgreSQL` `RAG` `Solidity` `Next.js` `Docker`
 
 ## Tech stack
 
-| | |
-|---|---|
-| **Backend** | <img src="https://skillicons.dev/icons?i=python,fastapi,flask,nodejs,express" alt="Python, FastAPI, Flask, Node.js, Express" height="36" /> |
-| **AI / ML** | <img src="https://skillicons.dev/icons?i=pytorch" alt="PyTorch" height="36" /> &nbsp; RAG, embeddings, LLM APIs |
-| **Data** | <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql" alt="PostgreSQL, MongoDB, MySQL" height="36" /> |
-| **DevOps** | <img src="https://skillicons.dev/icons?i=docker,githubactions,git" alt="Docker, GitHub Actions, Git" height="36" /> |
-| **Also** | <img src="https://skillicons.dev/icons?i=ts,nextjs,cpp" alt="TypeScript, Next.js, C++" height="36" /> |
+<img src="https://skillicons.dev/icons?i=python,fastapi,flask,nodejs,express,pytorch,postgres,mongodb,mysql,docker,githubactions,git,ts,nextjs,cpp&perline=8" alt="Python, FastAPI, Flask, Node.js, Express, PyTorch, PostgreSQL, MongoDB, MySQL, Docker, GitHub Actions, Git, TypeScript, Next.js, C++" />
 
-I also practise data structures and algorithms in C++: [LeetCode solutions](https://github.com/AYUSHDUBEY24/problemsSolved).
+## Contributions
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AYUSHDUBEY24/AYUSHDUBEY24/output/snake-dark.svg" />
