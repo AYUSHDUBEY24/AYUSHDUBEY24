@@ -1,29 +1,41 @@
-# Hello! I'm Ayush 👋
+<img src="./assets/banner.svg" alt="Ayush Dubey, Backend + AI Developer" width="100%" />
 
-## 📫 Connect With Me
+I'm a Computer Science undergraduate who builds **Python backends and LLM-powered tools**: APIs, retrieval pipelines, and the tests and containers around them.
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AYUSHDUBEY24)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ayush-dubey-430a19328/)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mrakdubey2004@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/ayush-dubey-430a19328/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:mrakdubey2004@gmail.com)
 
----
+## Featured work
 
-## 🌱 A Little About Me
+### [DocRunner](https://github.com/AYUSHDUBEY24/DOCRUNNER)
+A CLI that generates a project's README from its actual code. It caches a summary of each file, so only changed chunks go back to the LLM. Covered by 263 tests.<br>
+`Python` `LLM` `Groq` `CLI`
 
-I'm a Computer Science undergraduate driven by curiosity and a passion for technology. I enjoy learning new concepts, building practical projects, and continuously challenging myself to grow as a developer. I'm currently exploring Flutter for cross-platform app development and am always excited to learn new technologies that help me build meaningful solutions.
+### [TATHYA](https://github.com/AYUSHDUBEY24/TATHYA--sih26-)
+A secure case and evidence management system, built with a team for Smart India Hackathon 2026. It has role-based access, SHA-256 integrity checks with blockchain anchoring, and an AI assistant that searches only the documents a user is allowed to see.<br>
+`FastAPI` `PostgreSQL + pgvector` `RAG` `Next.js` `Docker`
 
----
+### [Gitscope](https://github.com/AYUSHDUBEY24/Gitscope)
+A GitHub analytics dashboard, built collaboratively, with Docker Compose and automated CI. [Live demo](https://gitscope-ebon.vercel.app)<br>
+`FastAPI` `Next.js` `MongoDB` `GitHub Actions`
 
-## 🛠️ Tech Stack
+### [Container security hardening](https://github.com/AYUSHDUBEY24/ca2devops)
+Hardened a Flask image and cut reported Trivy findings from 13,357 to 270 and its size from 1.61 GB to 232 MB, then signed it with Cosign.<br>
+`Docker` `Trivy` `Cosign`
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-### Tools
+## Tech stack
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+| | |
+|---|---|
+| **Backend** | <img src="https://skillicons.dev/icons?i=python,fastapi,flask,nodejs,express" alt="Python, FastAPI, Flask, Node.js, Express" height="36" /> |
+| **AI / ML** | <img src="https://skillicons.dev/icons?i=pytorch" alt="PyTorch" height="36" /> &nbsp; RAG, embeddings, LLM APIs |
+| **Data** | <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql" alt="PostgreSQL, MongoDB, MySQL" height="36" /> |
+| **DevOps** | <img src="https://skillicons.dev/icons?i=docker,githubactions,git" alt="Docker, GitHub Actions, Git" height="36" /> |
+| **Also** | <img src="https://skillicons.dev/icons?i=ts,nextjs,cpp" alt="TypeScript, Next.js, C++" height="36" /> |
+
+I also practise data structures and algorithms in C++: [LeetCode solutions](https://github.com/AYUSHDUBEY24/problemsSolved).
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AYUSHDUBEY24/AYUSHDUBEY24/output/snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/AYUSHDUBEY24/AYUSHDUBEY24/output/snake.svg" alt="Contribution graph animation" width="100%" />
+</picture>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" role="img" aria-label="Ayush Dubey, Backend and AI developer">
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .l { opacity: 0; animation: show 12s infinite; }
+    .l2 { animation-delay: 4s; } .l3 { animation-delay: 8s; }
+    .cur { animation: blink 1s steps(1) infinite; }
+    @keyframes show { 0% { opacity: 0 } 3%, 30% { opacity: 1 } 33%, 100% { opacity: 0 } }
+    @keyframes blink { 50% { opacity: 0 } }
+    @media (prefers-reduced-motion: reduce) { .l, .cur { animation: none } .l1 { opacity: 1 } }
+  </style>
+  <defs>
+    <linearGradient id="g" x1="0" x2="1"><stop stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+    <pattern id="d" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#30363d"/></pattern>
+  </defs>
+  <rect width="1000" height="260" rx="14" fill="#0d1117"/>
+  <rect width="1000" height="260" rx="14" fill="url(#d)"/>
+  <rect x=".5" y=".5" width="999" height="259" rx="14" fill="none" stroke="#30363d"/>
+  <circle cx="30" cy="28" r="6" fill="#ff5f56"/><circle cx="50" cy="28" r="6" fill="#ffbd2e"/><circle cx="70" cy="28" r="6" fill="#27c93f"/>
+  <text x="60" y="122" font-size="54" font-weight="700" fill="url(#g)">Ayush Dubey</text>
+  <text x="60" y="160" font-size="22" fill="#c9d1d9">Backend + AI Developer</text>
+  <g font-size="18" fill="#8b949e">
+    <text x="60" y="208" fill="#22d3ee">$</text>
+    <text class="l l1" x="82" y="208">building APIs with FastAPI and PostgreSQL</text>
+    <text class="l l2" x="82" y="208">RAG that answers only from what you may read</text>
+    <text class="l l3" x="82" y="208">LLM tools that don't pay to re-read your code</text>
+  </g>
+  <rect class="cur" x="60" y="222" width="10" height="3" fill="#a78bfa"/>
+</svg>
