@@ -20,7 +20,20 @@ I'm a Computer Science undergraduate who builds **Python backends and LLM-powere
 
 **[TATHYA](https://github.com/AYUSHDUBEY24/TATHYA--sih26-)** is a prototype for managing legal documents and evidence, built with a team for Smart India Hackathon 2026. Its AI assistant can only retrieve from cases the user has access to, and a changed file no longer matches its anchored hash.
 
-`FastAPI` `PostgreSQL` `RAG` `Solidity` `Next.js` `Docker`
+[![Tests](https://github.com/AYUSHDUBEY24/TATHYA--sih26-/actions/workflows/tests.yml/badge.svg)](https://github.com/AYUSHDUBEY24/TATHYA--sih26-/actions/workflows/tests.yml) `FastAPI` `PostgreSQL` `RAG` `Solidity` `Next.js` `Docker`
+
+<br>
+
+**[SumaRise](https://github.com/AYUSHDUBEY24/sumarise)** turns articles and PDFs into summaries in the length, style and language you pick. I led the two-person team that built it. **[Try it live](https://website-zeta-nine-82.vercel.app)**
+
+`Node.js` `Express` `Groq` `JavaScript` `Vercel`
+
+## Achievements
+
+- 🏆 **INNOTECH'26:** 1st place in the CyberShield category at KIET's annual technical fest
+- 🌍 **HACKHAZARDS'26:** Global Top 50 team
+- 🇮🇳 **Smart India Hackathon 2026:** cleared the institute round and shortlisted for national screening
+- ☁️ **AWS Certified Cloud Practitioner** (2026)
 
 ## Tech stack
 
