@@ -12,7 +12,7 @@ I'm a Computer Science undergraduate who builds **Python backends and LLM-powere
 
 **[DocRunner](https://github.com/AYUSHDUBEY24/DOCRUNNER)** is a CLI that writes a project's README from its source and keeps it up to date. Each chunk's summary is cached, so editing one file means re-summarizing only what changed in it. Covered by 263 tests.
 
-`Python` `CLI` `LLM` `Groq` `pytest`
+[![Tests](https://github.com/AYUSHDUBEY24/DOCRUNNER/actions/workflows/tests.yml/badge.svg)](https://github.com/AYUSHDUBEY24/DOCRUNNER/actions/workflows/tests.yml) `Python` `CLI` `LLM` `Groq` `pytest`
 
 <br>
 
