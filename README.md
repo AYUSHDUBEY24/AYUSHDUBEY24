@@ -18,7 +18,7 @@ I'm a Computer Science undergraduate who builds **Python backends and LLM-powere
 
 <a href="https://github.com/AYUSHDUBEY24/TATHYA--sih26-"><img src="./assets/tathya.svg" alt="TATHYA flow: uploads are hashed and anchored on a blockchain; questions are filtered by access rights before retrieval" width="100%" /></a>
 
-**[TATHYA](https://github.com/AYUSHDUBEY24/TATHYA--sih26-)** is a prototype for managing legal documents and evidence, built with a team for Smart India Hackathon 2026. Its AI assistant can only retrieve from cases the user has access to, and a changed file no longer matches its anchored hash.
+**[TATHYA](https://github.com/AYUSHDUBEY24/TATHYA--sih26-)** is a prototype for managing legal documents and evidence, built with a team for Smart India Hackathon 2026. It won the CyberShield category at INNOTECH'26. Its AI assistant can only retrieve from cases the user has access to, and a changed file no longer matches its anchored hash.
 
 [![Tests](https://github.com/AYUSHDUBEY24/TATHYA--sih26-/actions/workflows/tests.yml/badge.svg)](https://github.com/AYUSHDUBEY24/TATHYA--sih26-/actions/workflows/tests.yml) `FastAPI` `PostgreSQL` `RAG` `Solidity` `Next.js` `Docker`
 
@@ -30,7 +30,7 @@ I'm a Computer Science undergraduate who builds **Python backends and LLM-powere
 
 ## Achievements
 
-- 🏆 **INNOTECH'26:** 1st place in the CyberShield category at KIET's annual technical fest
+- 🏆 **INNOTECH'26:** 1st place with TATHYA in the CyberShield category at KIET's annual technical fest
 - 🌍 **HACKHAZARDS'26:** Global Top 50 team
 - 🚀 **Smart India Hackathon 2026:** cleared the institute round and shortlisted for national screening
 - ☁️ **AWS Certified Cloud Practitioner** (2026)
