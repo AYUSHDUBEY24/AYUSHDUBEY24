@@ -32,7 +32,7 @@ I'm a Computer Science undergraduate who builds **Python backends and LLM-powere
 
 - 🏆 **INNOTECH'26:** 1st place in the CyberShield category at KIET's annual technical fest
 - 🌍 **HACKHAZARDS'26:** Global Top 50 team
-- 🇮🇳 **Smart India Hackathon 2026:** cleared the institute round and shortlisted for national screening
+- 🚀 **Smart India Hackathon 2026:** cleared the institute round and shortlisted for national screening
 - ☁️ **AWS Certified Cloud Practitioner** (2026)
 
 ## Tech stack
